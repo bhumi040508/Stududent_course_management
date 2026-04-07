@@ -1,0 +1,2 @@
+# Stududent_course_management
+Stududent_course_management simple mini project
